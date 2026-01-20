@@ -31,7 +31,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${notoSansKr.variable}   antialiased relative `} suppressHydrationWarning>
+      <body
+        className={`${notoSansKr.variable}   antialiased relative `}
+        suppressHydrationWarning
+      >
         <ThemeProvider>
           {children}
           <DarkModeButton />
